@@ -66,3 +66,23 @@
 .loginBtn:hover {
   opacity: 0.9;
 }
+
+/* Mobile Responsive Fix */
+@media (max-width: 768px) {
+  .navContainer {
+    flex-direction: column;
+    gap: var(--space-md);
+    padding: var(--space-md);
+  }
+  
+  .navLinks {
+    gap: var(--space-md);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .navActions {
+    gap: var(--space-md);
+    justify-content: center;
+  }
+}

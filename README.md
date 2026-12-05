@@ -53,6 +53,4 @@ A responsive, modern e-commerce web interface built for BAT Techno. This phase o
 *(No real secrets or production passwords are used in this repository).*
 
 ## Links & Deliverables
-* **Live Preview:** [Insert your Vercel/Netlify preview link here]
-* **Demo Video:** [Insert link to your short navigation video here]
-* **Screenshots:** Reference the `/screenshots` folder for desktop, tablet, and mobile views.
+https://github.com/Alabbas0/ecommerce-frontend.git
