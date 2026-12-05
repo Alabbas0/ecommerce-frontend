@@ -1,0 +1,153 @@
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-xl);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-xl);
+}
+
+.addBtn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--border-radius);
+  font-weight: bold;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.statCard {
+  background-color: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  border-top: 4px solid var(--primary-color);
+}
+
+.statCard h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted-text-color);
+  text-transform: uppercase;
+}
+
+.statValue {
+  margin: var(--space-sm) 0 0 0;
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+.managementSection {
+  background-color: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+.managementSection h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid #eee;
+}
+
+.tableResponsive {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th, .table td {
+  padding: var(--space-md);
+  border-bottom: 1px solid #eee;
+}
+
+.table th {
+  background-color: #f9fafb;
+  color: var(--muted-text-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.productName {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.disabledRow {
+  background-color: #f9fafb;
+  opacity: 0.7;
+}
+
+.outOfStock {
+  color: var(--error-color);
+  font-weight: bold;
+}
+
+.badgeActive, .badgeDisabled {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.badgeActive {
+  background-color: #dcfce7;
+  color: var(--success-color);
+}
+
+.badgeDisabled {
+  background-color: #f3f4f6;
+  color: var(--muted-text-color);
+}
+
+.actionButtons {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.editBtn, .disableBtn {
+  padding: 4px 12px;
+  border-radius: var(--border-radius);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.editBtn {
+  background-color: #e5e7eb;
+  color: var(--text-color);
+}
+
+.disableBtn {
+  background-color: #fee2e2;
+  color: var(--error-color);
+}
+
+.disableBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+}

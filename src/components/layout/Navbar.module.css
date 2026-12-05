@@ -1,0 +1,68 @@
+.header {
+  background-color: var(--surface-color);
+  box-shadow: var(--box-shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navContainer {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-xl);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.navLinks {
+  display: flex;
+  gap: var(--space-xl);
+}
+
+.navLinks a {
+  font-weight: 500;
+  color: var(--text-color);
+  transition: color 0.2s;
+}
+
+.navLinks a:hover {
+  color: var(--secondary-color);
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.cartLink {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.cartCount {
+  margin-left: 4px;
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+
+.loginBtn {
+  background-color: var(--primary-color);
+  color: var(--surface-color);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--border-radius);
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.loginBtn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,239 @@
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-xl);
+}
+
+.pageTitle {
+  margin-bottom: var(--space-xl);
+  color: var(--text-color);
+}
+
+.layout {
+  display: flex;
+  gap: var(--space-xl);
+  align-items: flex-start;
+}
+
+.checkoutForm {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.formSection {
+  background-color: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+.formSection h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-lg);
+  font-size: 1.25rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: var(--space-sm);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.formGroup label {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.input, .inputError {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid #ddd;
+  border-radius: var(--border-radius);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: 2px solid var(--primary-color);
+  border-color: transparent;
+}
+
+.inputError {
+  border-color: var(--error-color);
+}
+
+.inputError:focus {
+  outline: 2px solid var(--error-color);
+}
+
+.errorText {
+  color: var(--error-color);
+  font-size: 0.85rem;
+}
+
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.submitBtn {
+  background-color: var(--primary-color);
+  color: var(--surface-color);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+.submitBtn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Summary Sidebar */
+.summary {
+  width: 380px;
+  background-color: var(--surface-color);
+  padding: var(--space-lg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  flex-shrink: 0;
+  position: sticky;
+  top: 100px;
+}
+
+.summary h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-lg);
+  font-size: 1.25rem;
+}
+
+.summaryItems {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.summaryItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.95rem;
+}
+
+.itemQty {
+  color: var(--muted-text-color);
+  font-weight: 500;
+  min-width: 25px;
+}
+
+.itemName {
+  flex-grow: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.itemPrice {
+  font-weight: 500;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: var(--space-md) 0;
+}
+
+.totalRow {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Success & Empty States */
+.successContainer, .emptyContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: var(--space-xl);
+}
+
+.successCard {
+  background-color: var(--surface-color);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  text-align: center;
+  max-width: 500px;
+}
+
+.successIcon {
+  width: 60px;
+  height: 60px;
+  background-color: var(--success-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto var(--space-lg);
+}
+
+.orderDetail {
+  background-color: var(--background-color);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
+  margin: var(--space-lg) 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-size: 1.1rem;
+}
+
+.homeBtn {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: white;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--border-radius);
+  font-weight: 500;
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column-reverse;
+  }
+  
+  .summary {
+    width: 100%;
+    position: static;
+  }
+}
